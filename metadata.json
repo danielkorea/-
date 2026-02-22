@@ -1,0 +1,7 @@
+{
+  "name": "粵學粵正 (LinguaAgent Cantonese)",
+  "description": "先進的粵語學習AI，提供語法分析、粵拼標註、多模態輸入（語音/圖像/文字）以及與多位特色導師進行粵語對話的功能。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
